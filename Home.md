@@ -56,7 +56,7 @@ Every push to the `master` branch triggers the **Deploy to EC2** GitHub Actions 
 | `DB_NAME` | PostgreSQL database name |
 | `DB_USER` | PostgreSQL username |
 | `DB_PASSWORD` | PostgreSQL password |
-| `REGIAO` | AWS Region for Cognito (e.g., `eu-west-3`) |
+| `REGION` | AWS Region for Cognito (e.g., `us-east-1`) |
 | `USER_POOL_ID` | AWS Cognito User Pool ID |
 
 ---
