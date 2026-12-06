@@ -73,4 +73,4 @@ Every push to the `master` branch triggers the **Deploy to EC2** GitHub Actions 
 ## 📚 Wiki Navigation
 
 * **Home** *(You are here)*
-* *(Add links to future pages here, e.g., `[[API Reference]]`, `[[Database Schema]]`, `[[Deployment Guide]]`)*
+* *(Adding links to future pages here, e.g., `[[API Reference]]`, `[[Database Schema]]`, `[[Deployment Guide]]`)*
